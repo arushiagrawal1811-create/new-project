@@ -1,0 +1,13 @@
+.card {
+    border: 2px solid black;
+    width: 350px;        /* Controls rectangle width */
+    padding: 20px;       /* Controls gap between text & border */
+    margin: auto;        /* Center the card */
+    text-align: center;
+}
+h1{
+    text-align: center;
+}
+img{
+    border-radius: 100%;
+}
